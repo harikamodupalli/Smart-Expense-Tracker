@@ -121,6 +121,28 @@ The application will open in your browser.
 - Cloud database integration.
 - Mobile-friendly interface.
 
+
+## 📸 Application Screenshots
+
+### 1. Login Page
+![Login Page](screenshots/login.png)
+
+### 2. Financial Dashboard
+![Dashboard](screenshots/Dashboard.png)
+
+### 3. Transaction Management
+![Transactions](screenshots/Transaction.png)
+
+### 4. Budget Management
+![Budgets](screenshots/Budgets.png)
+
+### 5. Expense Analytics
+![Analytics](screenshots/Analytics.png)
+
+### 6. Future Expense Prediction
+![Prediction](screenshots/Prediction.png)
+
+
 ## Author
 
 **Harika Modupalli**
