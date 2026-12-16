@@ -1,56 +1,132 @@
 # Smart Personal Expense Tracking and Future Expense Prediction System
 
-A beginner-friendly BTech final-year project built with Python, Streamlit, SQLite, Pandas, Plotly and Scikit-learn.
+A Python-based personal finance management application that helps users track daily income and expenses, manage monthly budgets, analyze spending patterns, and predict future expenses.
 
-## Features
-- User registration, login and logout
-- Password hashing using PBKDF2
-- Income and expense CRUD operations
-- Categories and transaction history
-- Monthly category budgets and warning messages
-- Financial dashboard and analytics
-- Monthly expense prediction using Linear Regression
-- Three-month Moving Average comparison
-- Basic walk-forward MAE evaluation
-- CSV export is available from the Transactions page instructions below
+## Project Overview
 
-## Requirements
-- Python 3.10 or later recommended
-- VS Code (or another Python editor)
+Managing personal finances is important, but tracking daily transactions and understanding spending habits can be difficult.
 
-## Setup on Windows
+The Smart Personal Expense Tracking and Future Expense Prediction System provides a centralized platform to record transactions, monitor budgets, visualize financial data, and estimate future expenses.
 
-Open a terminal inside this project folder.
+## Key Features
+
+- **User Authentication:** User registration, login, and logout.
+- **Expense Management:** Add, view, edit, and delete income and expense transactions.
+- **Budget Management:** Set monthly budgets for different spending categories.
+- **Financial Dashboard:** View total income, total expenses, net savings, and current-month expenses.
+- **Data Analytics:** Analyze monthly expense trends and category-wise spending.
+- **Expense Prediction:** Estimate future expenses using prediction techniques.
+- **Saving Suggestions:** Display suggestions based on recorded spending patterns.
+- **Data Export:** Download transaction records in CSV and Excel formats.
+
+## Dashboard Preview
+
+Add your actual application screenshots here.
+
+## Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| Python | Application development |
+| Streamlit | User interface |
+| SQLite | Database management |
+| Pandas | Data processing |
+| Plotly | Interactive visualizations |
+| Scikit-learn | Machine learning, if used in the prediction module |
+
+## Project Structure
+
+```text
+Smart-Expense-Tracker/
+│
+├── app.py
+├── auth.py
+├── database.py
+├── expense.py
+├── budget.py
+├── analytics.py
+├── prediction.py
+├── requirements.txt
+├── README.md
+├── .gitignore
+│
+└── data/
+    └── expense.db (created locally)
+```
+
+## Installation and Setup
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/harikamodupalli/Smart-Expense-Tracker.git
+```
+
+### 2. Open the project folder
+
+```bash
+cd Smart-Expense-Tracker
+```
+
+### 3. Create a virtual environment
 
 ```bash
 python -m venv venv
+```
+
+### 4. Activate the environment
+
+Windows PowerShell:
+
+```powershell
 venv\Scripts\activate
-python -m pip install --upgrade pip
+```
+
+### 5. Install dependencies
+
+```bash
 pip install -r requirements.txt
+```
+
+### 6. Run the application
+
+```bash
 python -m streamlit run app.py
 ```
 
-The browser should open the application.
+The application will open in your browser.
 
-## Database
-The SQLite database is created automatically at `data/expense.db` the first time the app runs.
+## Application Modules
 
-## How to use
-1. Create an account using the Create account tab.
-2. Log in.
-3. Add income and expense transactions.
-4. Set monthly budgets in the Budgets page.
-5. View charts in Dashboard and Analytics.
-6. Open Prediction after recording expenses across at least three different months.
+1. Authentication Module
+2. Transaction Management Module
+3. Budget Management Module
+4. Financial Dashboard Module
+5. Analytics Module
+6. Future Expense Prediction Module
 
-## Machine Learning notes
-- Linear Regression is trained on the user's monthly expense totals.
-- A three-month Moving Average is shown as a simple comparison.
-- The app requires at least three months of data before showing a forecast.
-- The MAE calculation uses a simple walk-forward evaluation and requires at least four months.
-- Forecasts are estimates, not financial guarantees. More months of representative data generally make evaluation more meaningful.
+## Expected Benefits
 
-## Important limitations
-- Transactions are entered manually; this version does not connect to bank accounts.
-- This is an educational project, not a financial product.
-- For real deployment, add HTTPS, stronger session controls, database backups, rate limiting, and security review.
+- Better visibility into personal spending.
+- Improved budget planning.
+- Easy tracking of income and expenses.
+- Better understanding of spending patterns.
+- Support for informed financial decisions.
+
+## Future Enhancements
+
+- Advanced expense forecasting.
+- Automated budget alerts.
+- Personalized saving recommendations.
+- Cloud database integration.
+- Mobile-friendly interface.
+
+## Author
+
+**Harika Modupalli**
+
+GitHub: https://github.com/harikamodupalli
+
+---
+
+*Smart Personal Expense Tracking and Future Expense Prediction System – A Python, Streamlit, SQLite and Machine Learning project.*
